@@ -1,0 +1,9 @@
+﻿{
+    "name":  "com.livestreamprocessor.host",
+    "description":  "Livestream Call Processor native yt-dlp host",
+    "path":  "C:\\Users\\Alex\\Downloads\\YouTube\\parker\\livestream processor\\native-host\\host.bat",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://hcimielalifolobjlaembkjpkaljcjdg/"
+                        ]
+}

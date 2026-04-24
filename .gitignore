@@ -1,0 +1,17 @@
+# Test folder
+test/
+
+# Video and audio files
+*.mp4
+*.mp3
+*.m4a
+*.wav
+*.mkv
+*.webm
+*.aac
+*.flac
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo

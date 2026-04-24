@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fcpxml version="1.11">
+  <resources>
+    <format height="1080" id="r1" colorSpace="1-1-1 (Rec. 709)" name="FFVideoFormatRateUndefined" width="1920" frameDuration="1/60s" />
+    <asset audioSources="1" format="r1" duration="21600/60s" id="r2" audioChannels="2" hasAudio="1" start="0s" name="2" hasVideo="1">
+      <media-rep src="file:///C:/Users/Alex/Downloads/YouTube/parker/2.mp4" kind="original-media" />
+    </asset>
+  </resources>
+  <library>
+    <event name="Auto-Editor Media Group">
+      <project name="2">
+        <sequence tcStart="0s" format="r1" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip offset="0s" duration="572/60s" tcFormat="NDF" start="0s" name="2" ref="r2" />
+            <asset-clip offset="572/60s" duration="348/60s" tcFormat="NDF" start="593/60s" name="2" ref="r2" />
+            <asset-clip offset="920/60s" duration="59/60s" tcFormat="NDF" start="1260/60s" name="2" ref="r2" />
+            <asset-clip offset="979/60s" duration="122/60s" tcFormat="NDF" start="1375/60s" name="2" ref="r2" />
+            <asset-clip offset="1101/60s" duration="46/60s" tcFormat="NDF" start="1518/60s" name="2" ref="r2" />
+            <asset-clip offset="1147/60s" duration="149/60s" tcFormat="NDF" start="1578/60s" name="2" ref="r2" />
+            <asset-clip offset="1296/60s" duration="47/60s" tcFormat="NDF" start="1743/60s" name="2" ref="r2" />
+            <asset-clip offset="1343/60s" duration="139/60s" tcFormat="NDF" start="1809/60s" name="2" ref="r2" />
+            <asset-clip offset="1482/60s" duration="41/60s" tcFormat="NDF" start="1971/60s" name="2" ref="r2" />
+            <asset-clip offset="1523/60s" duration="85/60s" tcFormat="NDF" start="2020/60s" name="2" ref="r2" />
+            <asset-clip offset="1608/60s" duration="34/60s" tcFormat="NDF" start="2124/60s" name="2" ref="r2" />
+            <asset-clip offset="1642/60s" duration="36/60s" tcFormat="NDF" start="2159/60s" name="2" ref="r2" />
+            <asset-clip offset="1678/60s" duration="75/60s" tcFormat="NDF" start="2233/60s" name="2" ref="r2" />
+            <asset-clip offset="1753/60s" duration="106/60s" tcFormat="NDF" start="2328/60s" name="2" ref="r2" />
+            <asset-clip offset="1859/60s" duration="117/60s" tcFormat="NDF" start="2485/60s" name="2" ref="r2" />
+            <asset-clip offset="1976/60s" duration="196/60s" tcFormat="NDF" start="2603/60s" name="2" ref="r2" />
+            <asset-clip offset="2172/60s" duration="51/60s" tcFormat="NDF" start="2804/60s" name="2" ref="r2" />
+            <asset-clip offset="2223/60s" duration="225/60s" tcFormat="NDF" start="2860/60s" name="2" ref="r2" />
+            <asset-clip offset="2448/60s" duration="178/60s" tcFormat="NDF" start="3153/60s" name="2" ref="r2" />
+            <asset-clip offset="2626/60s" duration="103/60s" tcFormat="NDF" start="3354/60s" name="2" ref="r2" />
+            <asset-clip offset="2729/60s" duration="364/60s" tcFormat="NDF" start="3484/60s" name="2" ref="r2" />
+            <asset-clip offset="3093/60s" duration="261/60s" tcFormat="NDF" start="3849/60s" name="2" ref="r2" />
+            <asset-clip offset="3354/60s" duration="124/60s" tcFormat="NDF" start="4118/60s" name="2" ref="r2" />
+            <asset-clip offset="3478/60s" duration="157/60s" tcFormat="NDF" start="4263/60s" name="2" ref="r2" />
+            <asset-clip offset="3635/60s" duration="211/60s" tcFormat="NDF" start="4426/60s" name="2" ref="r2" />
+            <asset-clip offset="3846/60s" duration="243/60s" tcFormat="NDF" start="4663/60s" name="2" ref="r2" />
+            <asset-clip offset="4089/60s" duration="35/60s" tcFormat="NDF" start="4952/60s" name="2" ref="r2" />
+            <asset-clip offset="4124/60s" duration="550/60s" tcFormat="NDF" start="4994/60s" name="2" ref="r2" />
+            <asset-clip offset="4674/60s" duration="467/60s" tcFormat="NDF" start="5615/60s" name="2" ref="r2" />
+            <asset-clip offset="5141/60s" duration="39/60s" tcFormat="NDF" start="6096/60s" name="2" ref="r2" />
+            <asset-clip offset="5180/60s" duration="691/60s" tcFormat="NDF" start="6157/60s" name="2" ref="r2" />
+            <asset-clip offset="5871/60s" duration="68/60s" tcFormat="NDF" start="6852/60s" name="2" ref="r2" />
+            <asset-clip offset="5939/60s" duration="237/60s" tcFormat="NDF" start="6936/60s" name="2" ref="r2" />
+            <asset-clip offset="6176/60s" duration="584/60s" tcFormat="NDF" start="7194/60s" name="2" ref="r2" />
+            <asset-clip offset="6760/60s" duration="609/60s" tcFormat="NDF" start="7783/60s" name="2" ref="r2" />
+            <asset-clip offset="7369/60s" duration="214/60s" tcFormat="NDF" start="8395/60s" name="2" ref="r2" />
+            <asset-clip offset="7583/60s" duration="275/60s" tcFormat="NDF" start="8632/60s" name="2" ref="r2" />
+            <asset-clip offset="7858/60s" duration="424/60s" tcFormat="NDF" start="8941/60s" name="2" ref="r2" />
+            <asset-clip offset="8282/60s" duration="572/60s" tcFormat="NDF" start="9395/60s" name="2" ref="r2" />
+            <asset-clip offset="8854/60s" duration="200/60s" tcFormat="NDF" start="9978/60s" name="2" ref="r2" />
+            <asset-clip offset="9054/60s" duration="463/60s" tcFormat="NDF" start="10185/60s" name="2" ref="r2" />
+            <asset-clip offset="9517/60s" duration="224/60s" tcFormat="NDF" start="10673/60s" name="2" ref="r2" />
+            <asset-clip offset="9741/60s" duration="476/60s" tcFormat="NDF" start="10899/60s" name="2" ref="r2" />
+            <asset-clip offset="10217/60s" duration="75/60s" tcFormat="NDF" start="11390/60s" name="2" ref="r2" />
+            <asset-clip offset="10292/60s" duration="185/60s" tcFormat="NDF" start="11481/60s" name="2" ref="r2" />
+            <asset-clip offset="10477/60s" duration="866/60s" tcFormat="NDF" start="11678/60s" name="2" ref="r2" />
+            <asset-clip offset="11343/60s" duration="360/60s" tcFormat="NDF" start="12569/60s" name="2" ref="r2" />
+            <asset-clip offset="11703/60s" duration="238/60s" tcFormat="NDF" start="12943/60s" name="2" ref="r2" />
+            <asset-clip offset="11941/60s" duration="158/60s" tcFormat="NDF" start="13204/60s" name="2" ref="r2" />
+            <asset-clip offset="12099/60s" duration="259/60s" tcFormat="NDF" start="13369/60s" name="2" ref="r2" />
+            <asset-clip offset="12358/60s" duration="932/60s" tcFormat="NDF" start="13683/60s" name="2" ref="r2" />
+            <asset-clip offset="13290/60s" duration="439/60s" tcFormat="NDF" start="14617/60s" name="2" ref="r2" />
+            <asset-clip offset="13729/60s" duration="1196/60s" tcFormat="NDF" start="15102/60s" name="2" ref="r2" />
+            <asset-clip offset="14925/60s" duration="333/60s" tcFormat="NDF" start="16299/60s" name="2" ref="r2" />
+            <asset-clip offset="15258/60s" duration="231/60s" tcFormat="NDF" start="16635/60s" name="2" ref="r2" />
+            <asset-clip offset="15489/60s" duration="412/60s" tcFormat="NDF" start="16923/60s" name="2" ref="r2" />
+            <asset-clip offset="15901/60s" duration="172/60s" tcFormat="NDF" start="17343/60s" name="2" ref="r2" />
+            <asset-clip offset="16073/60s" duration="115/60s" tcFormat="NDF" start="17545/60s" name="2" ref="r2" />
+            <asset-clip offset="16188/60s" duration="576/60s" tcFormat="NDF" start="17678/60s" name="2" ref="r2" />
+            <asset-clip offset="16764/60s" duration="457/60s" tcFormat="NDF" start="18281/60s" name="2" ref="r2" />
+            <asset-clip offset="17221/60s" duration="605/60s" tcFormat="NDF" start="18739/60s" name="2" ref="r2" />
+            <asset-clip offset="17826/60s" duration="106/60s" tcFormat="NDF" start="19345/60s" name="2" ref="r2" />
+            <asset-clip offset="17932/60s" duration="79/60s" tcFormat="NDF" start="19480/60s" name="2" ref="r2" />
+            <asset-clip offset="18011/60s" duration="87/60s" tcFormat="NDF" start="19628/60s" name="2" ref="r2" />
+            <asset-clip offset="18098/60s" duration="207/60s" tcFormat="NDF" start="19883/60s" name="2" ref="r2" />
+            <asset-clip offset="18305/60s" duration="172/60s" tcFormat="NDF" start="20107/60s" name="2" ref="r2" />
+            <asset-clip offset="18477/60s" duration="203/60s" tcFormat="NDF" start="20690/60s" name="2" ref="r2" />
+            <asset-clip offset="18680/60s" duration="240/60s" tcFormat="NDF" start="21204/60s" name="2" ref="r2" />
+            <asset-clip offset="18920/60s" duration="36/60s" tcFormat="NDF" start="21564/60s" name="2" ref="r2" />
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

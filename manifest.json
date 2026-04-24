@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Livestream Call Transcript Processor",
+  "version": "0.1.0",
+  "description": "Extract YouTube livestream transcripts, review call starts, select calls, and export processing JSON.",
+  "permissions": ["contextMenus", "nativeMessaging", "scripting", "storage", "tabs"],
+  "host_permissions": ["*://*.youtube.com/*", "*://youtu.be/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open transcript processor"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*", "*://youtu.be/*"],
+      "js": ["content-youtube.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

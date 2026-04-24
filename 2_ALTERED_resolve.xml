@@ -1,0 +1,2647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="5">
+  <sequence id="sequence-1">
+    <name>2</name>
+    <duration>18937</duration>
+    <rate>
+      <timebase>60</timebase>
+      <ntsc>TRUE</ntsc>
+    </rate>
+    <timecode>
+      <rate>
+        <timebase>60</timebase>
+        <ntsc>TRUE</ntsc>
+      </rate>
+      <string>00:00:00:00</string>
+      <frame>0</frame>
+      <displayformat>NDF</displayformat>
+    </timecode>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <width>1920</width>
+            <height>1080</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="clipitem-1-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>571</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>571</end>
+            <in>0</in>
+            <out>571</out>
+            <file id="file-video-1">
+              <name>2_resolve_source.mp4</name>
+              <pathurl>file://localhost/C:/Users/Alex/Downloads/YouTube/parker/FCPXML~1/2_RESO~1.MP4</pathurl>
+              <rate>
+                <timebase>60</timebase>
+                <ntsc>TRUE</ntsc>
+              </rate>
+              <duration>21578</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>60</timebase>
+                      <ntsc>TRUE</ntsc>
+                    </rate>
+                    <width>1920</width>
+                    <height>1080</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-2-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>348</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>571</start>
+            <end>919</end>
+            <in>592</in>
+            <out>940</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-3-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>59</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>919</start>
+            <end>978</end>
+            <in>1259</in>
+            <out>1318</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-4-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>122</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>978</start>
+            <end>1100</end>
+            <in>1374</in>
+            <out>1496</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-5-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>46</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1100</start>
+            <end>1146</end>
+            <in>1516</in>
+            <out>1562</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-6-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>149</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1146</start>
+            <end>1295</end>
+            <in>1576</in>
+            <out>1725</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-7-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>47</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1295</start>
+            <end>1342</end>
+            <in>1741</in>
+            <out>1788</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-8-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>139</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1342</start>
+            <end>1481</end>
+            <in>1807</in>
+            <out>1946</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-9-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>40</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1481</start>
+            <end>1521</end>
+            <in>1969</in>
+            <out>2009</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-10-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>85</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1521</start>
+            <end>1606</end>
+            <in>2018</in>
+            <out>2103</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-11-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>34</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1606</start>
+            <end>1640</end>
+            <in>2122</in>
+            <out>2156</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-12-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1640</start>
+            <end>1676</end>
+            <in>2157</in>
+            <out>2193</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-13-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>75</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1676</start>
+            <end>1751</end>
+            <in>2231</in>
+            <out>2306</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-14-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>106</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1751</start>
+            <end>1857</end>
+            <in>2326</in>
+            <out>2432</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-15-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>117</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1857</start>
+            <end>1974</end>
+            <in>2483</in>
+            <out>2600</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-16-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>196</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1974</start>
+            <end>2170</end>
+            <in>2600</in>
+            <out>2796</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-17-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>51</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2170</start>
+            <end>2221</end>
+            <in>2801</in>
+            <out>2852</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-18-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>225</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2221</start>
+            <end>2446</end>
+            <in>2857</in>
+            <out>3082</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-19-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>177</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2446</start>
+            <end>2623</end>
+            <in>3150</in>
+            <out>3327</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-20-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>103</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2623</start>
+            <end>2726</end>
+            <in>3351</in>
+            <out>3454</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-21-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>364</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2726</start>
+            <end>3090</end>
+            <in>3481</in>
+            <out>3845</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-22-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>261</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3090</start>
+            <end>3351</end>
+            <in>3845</in>
+            <out>4106</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-23-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>124</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3351</start>
+            <end>3475</end>
+            <in>4114</in>
+            <out>4238</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-24-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>156</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3475</start>
+            <end>3631</end>
+            <in>4259</in>
+            <out>4415</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-25-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>211</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3631</start>
+            <end>3842</end>
+            <in>4422</in>
+            <out>4633</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-26-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>243</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3842</start>
+            <end>4085</end>
+            <in>4658</in>
+            <out>4901</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-27-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>35</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>4085</start>
+            <end>4120</end>
+            <in>4947</in>
+            <out>4982</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-28-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>549</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>4120</start>
+            <end>4669</end>
+            <in>4989</in>
+            <out>5538</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-29-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>467</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>4669</start>
+            <end>5136</end>
+            <in>5609</in>
+            <out>6076</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-30-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>39</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5136</start>
+            <end>5175</end>
+            <in>6090</in>
+            <out>6129</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-31-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>690</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5175</start>
+            <end>5865</end>
+            <in>6151</in>
+            <out>6841</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-32-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>68</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5865</start>
+            <end>5933</end>
+            <in>6845</in>
+            <out>6913</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-33-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>237</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5933</start>
+            <end>6170</end>
+            <in>6929</in>
+            <out>7166</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-34-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>583</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>6170</start>
+            <end>6753</end>
+            <in>7187</in>
+            <out>7770</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-35-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>609</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>6753</start>
+            <end>7362</end>
+            <in>7775</in>
+            <out>8384</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-36-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>213</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>7362</start>
+            <end>7575</end>
+            <in>8387</in>
+            <out>8600</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-37-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>275</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>7575</start>
+            <end>7850</end>
+            <in>8623</in>
+            <out>8898</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-38-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>424</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>7850</start>
+            <end>8274</end>
+            <in>8932</in>
+            <out>9356</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-39-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>571</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>8274</start>
+            <end>8845</end>
+            <in>9386</in>
+            <out>9957</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-40-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>200</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>8845</start>
+            <end>9045</end>
+            <in>9968</in>
+            <out>10168</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-41-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>462</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>9045</start>
+            <end>9507</end>
+            <in>10175</in>
+            <out>10637</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-42-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>224</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>9507</start>
+            <end>9731</end>
+            <in>10662</in>
+            <out>10886</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-43-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>476</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>9731</start>
+            <end>10207</end>
+            <in>10888</in>
+            <out>11364</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-44-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>75</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>10207</start>
+            <end>10282</end>
+            <in>11379</in>
+            <out>11454</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-45-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>185</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>10282</start>
+            <end>10467</end>
+            <in>11470</in>
+            <out>11655</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-46-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>865</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>10467</start>
+            <end>11332</end>
+            <in>11666</in>
+            <out>12531</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-47-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>359</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>11332</start>
+            <end>11691</end>
+            <in>12556</in>
+            <out>12915</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-48-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>238</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>11691</start>
+            <end>11929</end>
+            <in>12930</in>
+            <out>13168</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-49-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>158</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>11929</start>
+            <end>12087</end>
+            <in>13191</in>
+            <out>13349</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-50-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>259</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>12087</start>
+            <end>12346</end>
+            <in>13356</in>
+            <out>13615</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-51-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>931</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>12346</start>
+            <end>13277</end>
+            <in>13669</in>
+            <out>14600</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-52-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>438</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>13277</start>
+            <end>13715</end>
+            <in>14602</in>
+            <out>15040</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-53-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>1195</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>13715</start>
+            <end>14910</end>
+            <in>15087</in>
+            <out>16282</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-54-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>333</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>14910</start>
+            <end>15243</end>
+            <in>16283</in>
+            <out>16616</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-55-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>231</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>15243</start>
+            <end>15474</end>
+            <in>16618</in>
+            <out>16849</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-56-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>411</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>15474</start>
+            <end>15885</end>
+            <in>16906</in>
+            <out>17317</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-57-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>172</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>15885</start>
+            <end>16057</end>
+            <in>17326</in>
+            <out>17498</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-58-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>115</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>16057</start>
+            <end>16172</end>
+            <in>17527</in>
+            <out>17642</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-59-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>575</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>16172</start>
+            <end>16747</end>
+            <in>17660</in>
+            <out>18235</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-60-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>457</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>16747</start>
+            <end>17204</end>
+            <in>18263</in>
+            <out>18720</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-61-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>604</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17204</start>
+            <end>17808</end>
+            <in>18720</in>
+            <out>19324</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-62-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>106</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17808</start>
+            <end>17914</end>
+            <in>19326</in>
+            <out>19432</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-63-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>79</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17914</start>
+            <end>17993</end>
+            <in>19461</in>
+            <out>19540</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-64-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>87</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17993</start>
+            <end>18080</end>
+            <in>19608</in>
+            <out>19695</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-65-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>207</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18080</start>
+            <end>18287</end>
+            <in>19863</in>
+            <out>20070</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-66-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>172</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18287</start>
+            <end>18459</end>
+            <in>20087</in>
+            <out>20259</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-67-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>202</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18459</start>
+            <end>18661</end>
+            <in>20669</in>
+            <out>20871</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-68-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>240</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18661</start>
+            <end>18901</end>
+            <in>21183</in>
+            <out>21423</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-69-video">
+            <name>2_resolve_source.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18901</start>
+            <end>18937</end>
+            <in>21542</in>
+            <out>21578</out>
+            <file id="file-video-1"/>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+      </video>
+      <audio>
+        <format>
+          <samplecharacteristics>
+            <depth>16</depth>
+            <samplerate>48000</samplerate>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="clipitem-1-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>571</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>571</end>
+            <in>0</in>
+            <out>571</out>
+            <file id="file-audio-1">
+              <name>2_resolve_source.mp3</name>
+              <pathurl>file://localhost/C:/Users/Alex/Downloads/YouTube/parker/FCPXML~1/2_RESO~1.MP3</pathurl>
+              <rate>
+                <timebase>60</timebase>
+                <ntsc>TRUE</ntsc>
+              </rate>
+              <duration>21578</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>2</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-2-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>348</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>571</start>
+            <end>919</end>
+            <in>592</in>
+            <out>940</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-3-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>59</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>919</start>
+            <end>978</end>
+            <in>1259</in>
+            <out>1318</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-4-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>122</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>978</start>
+            <end>1100</end>
+            <in>1374</in>
+            <out>1496</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-5-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>46</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1100</start>
+            <end>1146</end>
+            <in>1516</in>
+            <out>1562</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-6-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>149</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1146</start>
+            <end>1295</end>
+            <in>1576</in>
+            <out>1725</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-7-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>47</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1295</start>
+            <end>1342</end>
+            <in>1741</in>
+            <out>1788</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-8-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>139</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1342</start>
+            <end>1481</end>
+            <in>1807</in>
+            <out>1946</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-9-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>40</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1481</start>
+            <end>1521</end>
+            <in>1969</in>
+            <out>2009</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-10-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>85</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1521</start>
+            <end>1606</end>
+            <in>2018</in>
+            <out>2103</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-11-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>34</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1606</start>
+            <end>1640</end>
+            <in>2122</in>
+            <out>2156</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-12-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1640</start>
+            <end>1676</end>
+            <in>2157</in>
+            <out>2193</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-13-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>75</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1676</start>
+            <end>1751</end>
+            <in>2231</in>
+            <out>2306</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-14-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>106</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1751</start>
+            <end>1857</end>
+            <in>2326</in>
+            <out>2432</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-15-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>117</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1857</start>
+            <end>1974</end>
+            <in>2483</in>
+            <out>2600</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-16-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>196</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>1974</start>
+            <end>2170</end>
+            <in>2600</in>
+            <out>2796</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-17-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>51</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2170</start>
+            <end>2221</end>
+            <in>2801</in>
+            <out>2852</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-18-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>225</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2221</start>
+            <end>2446</end>
+            <in>2857</in>
+            <out>3082</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-19-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>177</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2446</start>
+            <end>2623</end>
+            <in>3150</in>
+            <out>3327</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-20-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>103</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2623</start>
+            <end>2726</end>
+            <in>3351</in>
+            <out>3454</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-21-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>364</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>2726</start>
+            <end>3090</end>
+            <in>3481</in>
+            <out>3845</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-22-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>261</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3090</start>
+            <end>3351</end>
+            <in>3845</in>
+            <out>4106</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-23-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>124</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3351</start>
+            <end>3475</end>
+            <in>4114</in>
+            <out>4238</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-24-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>156</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3475</start>
+            <end>3631</end>
+            <in>4259</in>
+            <out>4415</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-25-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>211</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3631</start>
+            <end>3842</end>
+            <in>4422</in>
+            <out>4633</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-26-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>243</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>3842</start>
+            <end>4085</end>
+            <in>4658</in>
+            <out>4901</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-27-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>35</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>4085</start>
+            <end>4120</end>
+            <in>4947</in>
+            <out>4982</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-28-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>549</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>4120</start>
+            <end>4669</end>
+            <in>4989</in>
+            <out>5538</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-29-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>467</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>4669</start>
+            <end>5136</end>
+            <in>5609</in>
+            <out>6076</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-30-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>39</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5136</start>
+            <end>5175</end>
+            <in>6090</in>
+            <out>6129</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-31-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>690</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5175</start>
+            <end>5865</end>
+            <in>6151</in>
+            <out>6841</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-32-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>68</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5865</start>
+            <end>5933</end>
+            <in>6845</in>
+            <out>6913</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-33-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>237</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>5933</start>
+            <end>6170</end>
+            <in>6929</in>
+            <out>7166</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-34-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>583</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>6170</start>
+            <end>6753</end>
+            <in>7187</in>
+            <out>7770</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-35-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>609</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>6753</start>
+            <end>7362</end>
+            <in>7775</in>
+            <out>8384</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-36-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>213</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>7362</start>
+            <end>7575</end>
+            <in>8387</in>
+            <out>8600</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-37-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>275</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>7575</start>
+            <end>7850</end>
+            <in>8623</in>
+            <out>8898</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-38-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>424</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>7850</start>
+            <end>8274</end>
+            <in>8932</in>
+            <out>9356</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-39-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>571</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>8274</start>
+            <end>8845</end>
+            <in>9386</in>
+            <out>9957</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-40-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>200</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>8845</start>
+            <end>9045</end>
+            <in>9968</in>
+            <out>10168</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-41-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>462</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>9045</start>
+            <end>9507</end>
+            <in>10175</in>
+            <out>10637</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-42-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>224</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>9507</start>
+            <end>9731</end>
+            <in>10662</in>
+            <out>10886</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-43-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>476</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>9731</start>
+            <end>10207</end>
+            <in>10888</in>
+            <out>11364</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-44-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>75</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>10207</start>
+            <end>10282</end>
+            <in>11379</in>
+            <out>11454</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-45-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>185</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>10282</start>
+            <end>10467</end>
+            <in>11470</in>
+            <out>11655</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-46-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>865</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>10467</start>
+            <end>11332</end>
+            <in>11666</in>
+            <out>12531</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-47-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>359</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>11332</start>
+            <end>11691</end>
+            <in>12556</in>
+            <out>12915</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-48-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>238</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>11691</start>
+            <end>11929</end>
+            <in>12930</in>
+            <out>13168</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-49-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>158</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>11929</start>
+            <end>12087</end>
+            <in>13191</in>
+            <out>13349</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-50-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>259</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>12087</start>
+            <end>12346</end>
+            <in>13356</in>
+            <out>13615</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-51-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>931</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>12346</start>
+            <end>13277</end>
+            <in>13669</in>
+            <out>14600</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-52-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>438</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>13277</start>
+            <end>13715</end>
+            <in>14602</in>
+            <out>15040</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-53-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>1195</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>13715</start>
+            <end>14910</end>
+            <in>15087</in>
+            <out>16282</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-54-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>333</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>14910</start>
+            <end>15243</end>
+            <in>16283</in>
+            <out>16616</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-55-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>231</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>15243</start>
+            <end>15474</end>
+            <in>16618</in>
+            <out>16849</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-56-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>411</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>15474</start>
+            <end>15885</end>
+            <in>16906</in>
+            <out>17317</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-57-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>172</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>15885</start>
+            <end>16057</end>
+            <in>17326</in>
+            <out>17498</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-58-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>115</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>16057</start>
+            <end>16172</end>
+            <in>17527</in>
+            <out>17642</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-59-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>575</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>16172</start>
+            <end>16747</end>
+            <in>17660</in>
+            <out>18235</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-60-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>457</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>16747</start>
+            <end>17204</end>
+            <in>18263</in>
+            <out>18720</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-61-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>604</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17204</start>
+            <end>17808</end>
+            <in>18720</in>
+            <out>19324</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-62-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>106</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17808</start>
+            <end>17914</end>
+            <in>19326</in>
+            <out>19432</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-63-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>79</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17914</start>
+            <end>17993</end>
+            <in>19461</in>
+            <out>19540</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-64-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>87</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>17993</start>
+            <end>18080</end>
+            <in>19608</in>
+            <out>19695</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-65-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>207</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18080</start>
+            <end>18287</end>
+            <in>19863</in>
+            <out>20070</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-66-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>172</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18287</start>
+            <end>18459</end>
+            <in>20087</in>
+            <out>20259</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-67-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>202</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18459</start>
+            <end>18661</end>
+            <in>20669</in>
+            <out>20871</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-68-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>240</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18661</start>
+            <end>18901</end>
+            <in>21183</in>
+            <out>21423</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <clipitem id="clipitem-69-audio">
+            <name>2_resolve_source.mp3</name>
+            <enabled>TRUE</enabled>
+            <duration>36</duration>
+            <rate>
+              <timebase>60</timebase>
+              <ntsc>TRUE</ntsc>
+            </rate>
+            <start>18901</start>
+            <end>18937</end>
+            <in>21542</in>
+            <out>21578</out>
+            <file id="file-audio-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+            <logginginfo/>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+      </audio>
+    </media>
+  </sequence>
+</xmeml>

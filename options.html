@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Livestream Call Processor</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Livestream Call Processor</h1>
+        <p id="captureStatus" class="status-line"></p>
+      </div>
+      <div class="topbar-actions">
+        <button id="refreshButton" type="button">Refresh</button>
+        <button id="deleteButton" type="button" class="danger" disabled>Delete</button>
+      </div>
+    </header>
+
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h2>Transcripts</h2>
+        </div>
+        <div id="transcriptList" class="transcript-list"></div>
+      </aside>
+
+      <main class="workspace">
+        <section class="tool-section download-settings">
+          <div class="section-heading">
+            <div>
+              <h3>Media Download</h3>
+              <p>Context-menu capture also starts a 1080p H.264 video and AAC audio download.</p>
+            </div>
+            <div class="section-actions">
+              <button id="testNativeHostButton" type="button">Test host</button>
+              <button id="chooseDownloadDirButton" type="button">Choose folder</button>
+              <button id="saveDownloadDirButton" type="button">Save folder</button>
+              <button id="downloadCurrentButton" type="button" disabled>Download selected video</button>
+            </div>
+          </div>
+          <div class="settings-grid">
+            <label>
+              <span>Download folder</span>
+              <input id="downloadDirectory" type="text" spellcheck="false">
+            </label>
+            <label>
+              <span>Extension ID</span>
+              <input id="extensionId" type="text" readonly>
+            </label>
+          </div>
+          <p id="downloadStatus" class="status-line"></p>
+        </section>
+
+        <section id="emptyState" class="empty-state">
+          <h2>No transcript selected</h2>
+          <p>Use the YouTube context menu to capture a livestream transcript.</p>
+        </section>
+
+        <section id="detailView" class="detail-view" hidden>
+          <div class="video-summary">
+            <div>
+              <h2 id="videoTitle"></h2>
+              <a id="videoUrl" target="_blank" rel="noreferrer"></a>
+            </div>
+            <dl>
+              <div>
+                <dt>Segments</dt>
+                <dd id="segmentCount"></dd>
+              </div>
+              <div>
+                <dt>Candidates</dt>
+                <dd id="candidateCount"></dd>
+              </div>
+              <div>
+                <dt>Calls</dt>
+                <dd id="callCount"></dd>
+              </div>
+            </dl>
+          </div>
+
+          <section class="tool-section">
+            <div class="section-heading">
+              <div>
+                <h3>Call Start Review</h3>
+                <p>High confidence matches are accepted by default; lower confidence matches stay pending.</p>
+              </div>
+              <div class="section-actions">
+                <button id="acceptHighButton" type="button">Accept high</button>
+                <button id="rebuildButton" type="button">Rebuild calls</button>
+              </div>
+            </div>
+            <div id="candidateList" class="candidate-list"></div>
+          </section>
+
+          <section class="tool-section">
+            <div class="section-heading">
+              <div>
+                <h3>Calls Ranked By Duration</h3>
+                <p>Use the delimiter to select every ranked call above a cutoff.</p>
+              </div>
+              <div class="section-actions">
+                <button id="selectThroughButton" type="button" disabled>Select through delimiter</button>
+                <button id="clearSelectionButton" type="button">Clear</button>
+              </div>
+            </div>
+            <div id="callList" class="call-list"></div>
+          </section>
+
+          <section class="tool-section">
+            <div class="section-heading">
+              <div>
+                <h3>Search Terms</h3>
+                <p>One string or phrase per line.</p>
+              </div>
+              <div class="section-actions">
+                <button id="saveTermsButton" type="button">Save terms</button>
+                <button id="exportButton" type="button">Export selected JSON</button>
+              </div>
+            </div>
+            <textarea id="searchTerms" spellcheck="false"></textarea>
+            <p id="exportStatus" class="status-line"></p>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="transcript-analysis.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

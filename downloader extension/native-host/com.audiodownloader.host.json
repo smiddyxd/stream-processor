@@ -1,0 +1,7 @@
+{
+  "name": "com.audiodownloader.host",
+  "description": "YouTube Downloader native messaging host",
+  "path": "F:\\Main\\code\\apps\\audio downloader app\\chrome-extension\\native-host\\host.bat",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://eoekfmjpfadjgnbmdofgnmcnmcfghppc/"]
+}
